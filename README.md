@@ -1,4 +1,4 @@
-# Projeto
+# Projeto Slay the Spire
 Projeto de jogo de Cartas
 
 Esse jogo foi inspirado no jogo "Slay the Spire", na qual o principal objetivo é jogar turnos com cartas com tipos diferentes, como ATAQUE, DEFESA, ESPECIAL, e vencer 10 rodadas. 
